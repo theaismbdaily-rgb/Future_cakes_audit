@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Future Cakes - Digital Marketing Audit Infographic</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #F8F9FA;
+        }
+        .chart-container {
+            position: relative;
+            width: 100%;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+            height: 300px;
+            max-height: 400px;
+        }
+        @media (min-width: 768px) {
+            .chart-container {
+                height: 350px;
+            }
+        }
+        .kpi-card {
+            background-color: white;
+            border-radius: 0.75rem;
+            box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+            padding: 1.5rem;
+            text-align: center;
+            border-left: 5px solid;
+        }
+        .stat-number {
+            font-size: 2.5rem;
+            font-weight: 900;
+        }
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            left: 1rem;
+            top: 1rem;
+            bottom: -1rem;
+            width: 2px;
+            background-color: #E5E7EB;
+        }
+        .timeline-dot {
+            position: absolute;
+            left: calc(1rem - 9px);
+            top: 1rem;
+            height: 20px;
+            width: 20px;
+            border-radius: 9999px;
+            border-width: 3px;
+            border-color: white;
+            background-color: #118AB2;
+        }
+    </style>
+</head>
+<body class="text-[#073B4C]">
+
+    <header class="bg-white shadow-md">
+        <div class="container mx-auto px-6 py-4">
+            <h1 class="text-3xl font-bold text-[#FF6B6B]">Future Cakes: A Recipe for Digital Growth</h1>
+            <p class="text-lg text-gray-600">Comprehensive Digital Marketing Audit & Strategy</p>
+        </div>
+    </header>
+
+    <main class="container mx-auto px-6 py-12">
+        <section id="opportunity" class="text-center mb-16">
+            <h2 class="text-4xl font-extrabold mb-4">The Sweet Opportunity</h2>
+            <p class="text-xl max-w-3xl mx-auto text-gray-700 mb-8">Future Cakes holds a powerful advantage in Kolkata's bakery market with its unique promise. However, this potential is untapped due to a near-absent digital presence.</p>
+            <div class="bg-white rounded-xl shadow-lg p-8 inline-block border-4 border-[#FFD166]">
+                <div class="text-8xl font-black text-[#118AB2]">10</div>
+                <div class="text-3xl font-bold mt-2">Minute Ready Fresh Cream Cakes</div>
+                <p class="mt-4 text-gray-600 font-semibold">"Kolkata's Only Instant Fresh Cream Bakery - Pure Veg & No Preservatives"</p>
+            </div>
+        </section>
+        
+        <section id="crisis" class="mb-16">
+            <h2 class="text-4xl font-extrabold text-center mb-8">The Digital Crisis</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-white p-6 rounded-lg shadow-md border-l-8 border-red-500">
+                    <h3 class="text-2xl font-bold mb-3">Website: CRITICAL</h3>
+                    <ul class="list-disc list-inside space-y-2 text-gray-700">
+                        <li>Essentially a non-functional gallery</li>
+                        <li>Zero e-commerce capability</li>
+                        <li>No contact information or navigation</li>
+                        <li>Not mobile-optimized</li>
+                        <li>Missing SSL security certificate</li>
+                    </ul>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-md border-l-8 border-yellow-500">
+                    <h3 class="text-2xl font-bold mb-3">Local SEO: POOR</h3>
+                    <ul class="list-disc list-inside space-y-2 text-gray-700">
+                        <li>Incomplete Google Business Profile</li>
+                        <li>Missing business description & USP</li>
+                        <li>Insufficient photos & no updates</li>
+                        <li>No customer reviews or social proof</li>
+                        <li>Inactive Zomato listing</li>
+                    </ul>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-md border-l-8 border-blue-500">
+                    <h3 class="text-2xl font-bold mb-3">Marketing: MINIMAL</h3>
+                    <ul class="list-disc list-inside space-y-2 text-gray-700">
+                        <li>Instagram has only 92 followers</li>
+                        <li>No Facebook or YouTube presence</li>
+                        <li>No WhatsApp for business setup</li>
+                        <li>No content or email marketing</li>
+                        <li>Absent from local review platforms</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="competition" class="mb-16">
+            <h2 class="text-4xl font-extrabold text-center mb-8">The Competitive Landscape</h2>
+            <div class="bg-white p-6 rounded-lg shadow-md">
+                <p class="text-center text-gray-700 mb-4">Competitors like Bakingo and FNP have established robust digital storefronts, capturing the market share Future Cakes is missing. The chart below illustrates the significant feature gap.</p>
+                <div class="chart-container">
+                    <canvas id="competitorChart"></canvas>
+                </div>
+            </div>
+        </section>
+
+        <section id="projections" class="mb-16">
+            <h2 class="text-4xl font-extrabold text-center mb-8">Projected Growth Potential</h2>
+            <p class="text-center text-gray-700 mb-8 max-w-3xl mx-auto">By implementing the recommended strategies, Future Cakes can transform its digital performance, leading to substantial growth in visibility, orders, and revenue.</p>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="kpi-card border-[#FF6B6B]">
+                    <h3 class="text-xl font-semibold mb-2">Online Visibility</h3>
+                    <p class="stat-number text-[#FF6B6B]">400%</p>
+                    <p class="text-gray-600">Potential Increase</p>
+                </div>
+                <div class="kpi-card border-[#FFD166]">
+                    <h3 class="text-xl font-semibold mb-2">New Weekly Orders</h3>
+                    <p class="stat-number text-[#FFD166]">200+</p>
+                    <p class="text-gray-600">Target by Month 6</p>
+                </div>
+                 <div class="kpi-card border-[#06D6A0]">
+                    <h3 class="text-xl font-semibold mb-2">Conversion Rate</h3>
+                    <p class="stat-number text-[#06D6A0]">2.5%</p>
+                    <p class="text-gray-600">From 0% to Industry Standard</p>
+                </div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mt-8">
+                <div class="bg-white p-6 rounded-lg shadow-md">
+                     <h3 class="text-2xl font-bold text-center mb-4">Projected Weekly Online Orders (6 Months)</h3>
+                     <p class="text-center text-gray-600 mb-4">A phased approach will steadily build online order volume, reaching over 200 per week within six months.</p>
+                     <div class="chart-container">
+                        <canvas id="ordersChart"></canvas>
+                    </div>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-md">
+                    <h3 class="text-2xl font-bold text-center mb-4">Target Conversion Rate</h3>
+                    <p class="text-center text-gray-600 mb-4">Moving from a non-functional site (0% conversion) to a professional e-commerce platform can achieve and surpass the industry standard rate of 2-3%.</p>
+                    <div class="chart-container">
+                        <canvas id="conversionChart"></canvas>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="roadmap" class="mb-16">
+            <h2 class="text-4xl font-extrabold text-center mb-8">The 6-Month Implementation Roadmap</h2>
+            <div class="relative pl-8">
+                <div class="timeline-item relative pb-8">
+                    <div class="timeline-dot"></div>
+                    <h3 class="text-2xl font-bold">Weeks 1-2: Emergency Fixes</h3>
+                    <p class="text-gray-600">Establish basic functionality to stop losing customers immediately.</p>
+                    <ul class="list-disc list-inside mt-2 space-y-1 pl-4 text-gray-700">
+                        <li>Add Contact Info & WhatsApp Button to Website</li>
+                        <li>Fully Optimize Google Business Profile</li>
+                        <li>Set Up WhatsApp Business Catalog</li>
+                        <li>Create & Complete Facebook Page</li>
+                    </ul>
+                </div>
+                <div class="timeline-item relative pb-8">
+                    <div class="timeline-dot"></div>
+                    <h3 class="text-2xl font-bold">Months 1-2: Foundation & Expansion</h3>
+                    <p class="text-gray-600">Build a proper e-commerce platform and begin active marketing.</p>
+                     <ul class="list-disc list-inside mt-2 space-y-1 pl-4 text-gray-700">
+                        <li>Launch Full E-commerce Website (Shopify/WooCommerce)</li>
+                        <li>Onboard onto Swiggy & Zomato</li>
+                        <li>Start Paid Social Media Ad Campaigns</li>
+                        <li>Launch Review Generation & Loyalty Programs</li>
+                    </ul>
+                </div>
+                 <div class="timeline-item relative pb-0">
+                    <div class="timeline-dot"></div>
+                    <h3 class="text-2xl font-bold">Months 3-6: Optimization & Growth</h3>
+                    <p class="text-gray-600">Refine strategies to maximize organic reach and customer retention.</p>
+                     <ul class="list-disc list-inside mt-2 space-y-1 pl-4 text-gray-700">
+                        <li>Develop SEO-focused Blog Content</li>
+                        <li>Create Location-Specific Landing Pages</li>
+                        <li>Partner with Local Food Influencers</li>
+                        <li>A/B Test Website for Conversion Optimization</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="budget" class="mb-16">
+            <h2 class="text-4xl font-extrabold text-center mb-8">Recommended Budget Allocation</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div class="bg-white p-6 rounded-lg shadow-md">
+                    <h3 class="text-2xl font-bold text-center mb-4">Month 1 Investment (₹75k - ₹1 Lakh)</h3>
+                    <p class="text-center text-gray-600 mb-4">A foundational investment to build the necessary digital infrastructure from the ground up.</p>
+                    <div class="chart-container">
+                        <canvas id="initialBudgetChart"></canvas>
+                    </div>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-md">
+                    <h3 class="text-2xl font-bold text-center mb-4">Monthly Recurring (₹40k - ₹50k)</h3>
+                    <p class="text-center text-gray-600 mb-4">A sustained marketing effort to drive traffic, engage customers, and build the brand online.</p>
+                    <div class="chart-container">
+                        <canvas id="recurringBudgetChart"></canvas>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-[#073B4C] text-white py-6">
+        <div class="container mx-auto px-6 text-center">
+            <p>&copy; 2025 Future Cakes Digital Strategy. This report is a strategic recommendation.</p>
+        </div>
+    </footer>
+
+    <script>
+        function wrapLabels(label, maxLength) {
+            if (typeof label !== 'string' || label.length <= maxLength) {
+                return label;
+            }
+            const words = label.split(' ');
+            const lines = [];
+            let currentLine = '';
+            words.forEach(word => {
+                if ((currentLine + word).length > maxLength) {
+                    lines.push(currentLine.trim());
+                    currentLine = '';
+                }
+                currentLine += word + ' ';
+            });
+            lines.push(currentLine.trim());
+            return lines;
+        }
+
+        const tooltipTitleCallback = function(tooltipItems) {
+            const item = tooltipItems[0];
+            let label = item.chart.data.labels[item.dataIndex];
+            if (Array.isArray(label)) {
+                return label.join(' ');
+            } else {
+                return label;
+            }
+        };
+
+        const defaultChartOptions = {
+            responsive: true,
+            maintainAspectRatio: false,
+            plugins: {
+                legend: {
+                    position: 'bottom',
+                },
+                tooltip: {
+                    callbacks: {
+                        title: tooltipTitleCallback
+                    }
+                }
+            }
+        };
+        
+        const chartColors = ['#FF6B6B', '#FFD166', '#06D6A0', '#118AB2', '#073B4C'];
+
+        document.addEventListener('DOMContentLoaded', () => {
+            const competitorCtx = document.getElementById('competitorChart').getContext('2d');
+            new Chart(competitorCtx, {
+                type: 'bar',
+                data: {
+                    labels: ['Online Ordering', 'Custom Cake Builder', 'Same-Day Delivery', 'Active Social Media'],
+                    datasets: [
+                        {
+                            label: 'Future Cakes',
+                            data: [0, 0, 1, 0.2],
+                            backgroundColor: '#FF6B6B',
+                            borderColor: '#FF6B6B',
+                            borderWidth: 1
+                        },
+                        {
+                            label: 'Competitors (Average)',
+                            data: [1, 1, 1, 1],
+                            backgroundColor: '#073B4C',
+                            borderColor: '#073B4C',
+                            borderWidth: 1
+                        }
+                    ]
+                },
+                options: {
+                    ...defaultChartOptions,
+                    indexAxis: 'y',
+                    scales: {
+                        x: {
+                            ticks: {
+                                callback: function(value) {
+                                    if (value === 1) return 'Yes';
+                                    if (value === 0) return 'No';
+                                    return '';
+                                }
+                            }
+                        }
+                    }
+                }
+            });
+
+            const ordersCtx = document.getElementById('ordersChart').getContext('2d');
+            new Chart(ordersCtx, {
+                type: 'line',
+                data: {
+                    labels: ['Month 1', 'Month 2', 'Month 3', 'Month 4', 'Month 5', 'Month 6'],
+                    datasets: [{
+                        label: 'Weekly Online Orders',
+                        data: [30, 70, 120, 160, 180, 200],
+                        borderColor: '#06D6A0',
+                        backgroundColor: 'rgba(6, 214, 160, 0.2)',
+                        fill: true,
+                        tension: 0.4
+                    }]
+                },
+                options: defaultChartOptions
+            });
+            
+            const conversionCtx = document.getElementById('conversionChart').getContext('2d');
+            new Chart(conversionCtx, {
+                type: 'doughnut',
+                data: {
+                    labels: ['Target Conversion (2.5%)', 'Non-Conversion (97.5%)'],
+                    datasets: [{
+                        data: [2.5, 97.5],
+                        backgroundColor: ['#06D6A0', '#E5E7EB'],
+                    }]
+                },
+                options: defaultChartOptions
+            });
+
+            const initialBudgetCtx = document.getElementById('initialBudgetChart').getContext('2d');
+            const initialLabels = ['E-commerce Dev', 'Photography/Content', 'Social Media Ads', 'Website Fixes', 'Google Maps Opt.'];
+            new Chart(initialBudgetCtx, {
+                type: 'doughnut',
+                data: {
+                    labels: initialLabels.map(label => wrapLabels(label, 16)),
+                    datasets: [{
+                        label: 'Month 1 Investment',
+                        data: [50000, 15000, 10000, 10000, 5000],
+                        backgroundColor: chartColors,
+                    }]
+                },
+                options: defaultChartOptions
+            });
+            
+            const recurringBudgetCtx = document.getElementById('recurringBudgetChart').getContext('2d');
+            const recurringLabels = ['Digital Marketing Team/Agency', 'Paid Advertising', 'Tools & Software', 'Content Creation'];
+            new Chart(recurringBudgetCtx, {
+                type: 'doughnut',
+                data: {
+                    labels: recurringLabels.map(label => wrapLabels(label, 16)),
+                    datasets: [{
+                        label: 'Monthly Recurring Budget',
+                        data: [20000, 15000, 5000, 5000],
+                        backgroundColor: chartColors,
+                    }]
+                },
+                options: defaultChartOptions
+            });
+        });
+    </script>
+</body>
+  </html>
+  
